@@ -1,0 +1,15 @@
+Source: texlive-atomicreactions
+Section: tex
+Priority: optional
+Maintainer: Абдусалам Бабатов <ambabatov@edu.hse.ru>
+Build-Depends: debhelper-compat (= 13), tex-common
+Standards-Version: 4.6.2
+Homepage: https://ctan.org/pkg/atomicreactions
+Rules-Requires-Root: no
+
+Package: texlive-atomicreactions
+Architecture: all
+Depends: ${misc:Depends}, texlive-latex-base, texlive-pictures
+Description: Simple representation of atomic shell reactions and Bohr model
+ Simple representation of atomic shell reactions, including direct
+ ionisation and excitation-autoionisation, and a low-level Bohr model.

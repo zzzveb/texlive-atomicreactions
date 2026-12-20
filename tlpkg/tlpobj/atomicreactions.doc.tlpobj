@@ -1,0 +1,10 @@
+name atomicreactions.doc
+category Package
+revision 79355
+shortdesc doc files of atomicreactions
+relocated 1
+docfiles size=89
+ RELOC/doc/latex/atomicreactions/README.md
+ RELOC/doc/latex/atomicreactions/atomicreactions-manual.pdf
+ RELOC/doc/latex/atomicreactions/atomicreactions-manual.tex
+ RELOC/doc/latex/atomicreactions/atomicreactions.bib

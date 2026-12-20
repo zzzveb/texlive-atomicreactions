@@ -1,0 +1,15 @@
+name atomicreactions
+category Package
+revision 79355
+shortdesc Simple representation of atomic shell reactions and Bohr model
+relocated 1
+longdesc Simple representation of atomic shell reactions like direct
+longdesc ionisation or excitation-autoionisation. It also provides a
+longdesc low-level Bohr model illustration.
+runfiles size=10
+ RELOC/tex/latex/atomicreactions/atomicreactions.sty
+catalogue-contact-repository https://github.com/micheld93/atomicreactions-LaTeX
+catalogue-ctan /graphics/pgf/contrib/atomicreactions
+catalogue-license lppl1.3c
+catalogue-topics diagram pgf-tikz physics
+catalogue-version 1.0.1
